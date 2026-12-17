@@ -113,7 +113,7 @@ An **Effective Field Theory** (EFT) is the description of a physical system by s
 <div style="font-size: 18px;">
   <table>
     <thead>
-      <tr style="background-color: #d6e4eb;">
+      <tr style="background-color: #ebeff2;">
         <th><strong>Talk Title</strong></th>
         <th><strong>Event</strong></th>
         <th><strong>Institution</strong></th>
@@ -122,6 +122,13 @@ An **Effective Field Theory** (EFT) is the description of a physical system by s
       </tr>
     </thead>
     <tbody>
+        <tr>
+        <td><em>Positivity Bounds on the EFT of Inflation </em></td>
+        <td><a href="https://cospa-workshop.netlify.app">COSPA</a></td>
+        <td>Universidad Federico Santa María</td>
+        <td>Workshop</td>
+        <td>December 15, 2026, Santiago, Chile</td>
+      </tr>
       <tr>
         <td><em>Positivity Bounds on Inflation <a href="/assets/documents/CosmoSurVIII.pdf" target="_blank"> [slides <i class="fa-regular fa-file-pdf"></i>]</a></em></td>
         <td><a href="https://cosmosur8.github.io">CosmoSur VIII</a></td>
